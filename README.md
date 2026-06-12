@@ -35,9 +35,10 @@ pipenv run python main.py add-task --project "<the added project title>" --title
 ```
 
 ## Flag a Task as Complete:
+***N/b: --id "insert number here"***
 
 ```Bash
-pipenv run python main.py complete-task --id "<number>"
+pipenv run python main.py complete-task --id "###"
 ```
 
 ## View All Projects:
