@@ -3,6 +3,10 @@
     "Alice": {
       "name": "Alice",
       "email": "alice@dev.com"
+    },
+    "KINZU": {
+      "name": "KINZU",
+      "email": "manman@mail.com"
     }
   },
   "projects": {
@@ -11,6 +15,12 @@
       "description": "No description provided.",
       "due_date": "2026-11-20",
       "owner_name": "Alice"
+    },
+    "CLI TOOL": {
+      "title": "CLI TOOL",
+      "description": "No description provided.",
+      "due_date": "2026-11-08",
+      "owner_name": "KINZU"
     }
   },
   "tasks": {
@@ -20,6 +30,13 @@
       "title": "Configure CORS Policies",
       "status": "Complete",
       "assigned_to": "Alice"
+    },
+    "2": {
+      "task_id": "2",
+      "project_title": "CLI TOOL",
+      "title": "CLI maning",
+      "status": "Complete",
+      "assigned_to": "KINZU"
     }
   }
 }
