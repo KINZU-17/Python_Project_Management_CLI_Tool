@@ -41,6 +41,13 @@ pipenv run python main.py add-task --project "<the added project title>" --title
 pipenv run python main.py complete-task --id "###"
 ```
 
+## View Help Menu
+Displays the main help manual, detailing all available subcommands and systemic descriptions.
+
+```Bash
+pipenv run python main.py --help
+```
+
 ## View Projects Assigned to a Specific User
 To isolate and display only the projects owned by a specific developer (e.g., "Alice"), pass the --user flag:
 
